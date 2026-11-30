@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="https://i.ibb.co/FbQPBw1H/file-0000000019288210b89bb97feaaacb8a.png" width="100%" alt="ChatTranslate Banner">
+
 # ChatTranslate
 
 **Minecraft Sohbet Mesajları İçin Otomatik Kelime Dönüştürme Eklentisi**
 
-[![Platform](https://img.shields.io/badge/Platform-Bukkit%20%7C%20Spigot%20%7C%20Paper-blueviolet?style=for-the-badge)]()
+[![Platform](https://img.shields.io/badge/Platform-Bukkit%20%7C%20Spigot%20%7C%20Paper-purple?style=for-the-badge)]()
 [![Language](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge)]()
 
 </div>
@@ -13,13 +15,9 @@
 
 ## 📌 Hakkında
 
-ChatTranslate, Minecraft sunucuları için geliştirilmiş, oyuncuların sohbet mesajlarındaki belirli kelime ve kısaltmaları otomatik olarak tanımlanan ifadelerle değiştiren bir sohbet eklentisidir.
+ChatTranslate, Minecraft sunucuları için geliştirilmiş, oyuncuların sohbet mesajlarındaki belirli kelime ve kısaltmaları otomatik olarak tanımlanan ifadelerle değiştiren, yapılandırılabilir ve kullanımı kolay bir sohbet eklentisidir.
 
-Yapılandırılabilir ve kullanımı kolay sistemi sayesinde oyuncuların kullandığı kısaltmaları istediğiniz ifadelerle değiştirebilir, sunucunuzdaki sohbet deneyimini daha düzenli hale getirebilirsiniz.
-
-**Örnek:**
-- `Sa` → `Selamün Aleyküm`
-- `Mrb` → `Merhaba`
+Örneğin, oyuncu sohbete `Sa` yazdığında bu ifade otomatik olarak `Selamün Aleyküm` şeklinde dönüştürülür.
 
 ## ✨ Özellikler
 
@@ -33,7 +31,12 @@ Yapılandırılabilir ve kullanımı kolay sistemi sayesinde oyuncuların kullan
 
 Eklenti, yapılandırma dosyasında tanımlanan kelime ve ifadeleri oyuncuların sohbet mesajlarında otomatik olarak dönüştürür.
 
-Örneğin, yapılandırmada `Sa` kelimesi `Selamün Aleyküm` olarak tanımlandığında oyuncu sohbete `Sa` yazdığında mesaj otomatik olarak dönüştürülür.
+**Örnek dönüşümler:**
+
+| Yazılan | Dönüştürülen |
+|---|---|
+| Sa | Selamün Aleyküm |
+| Mrb | Merhaba |
 
 ## 📦 Desteklenen Platformlar
 
